@@ -1,0 +1,35 @@
+# Fusion Simulator in Python
+
+Simulador de fusão nuclear desenvolvido em Python com visualização em tempo real.
+Projeto didático e técnico, projetado para demonstrar física numérica, modelagem e gráficos 3D.
+
+---
+
+## 📌 Visão Geral
+
+Este simulador modela processos essenciais de fusão e visualiza a evolução dinâmica em tempo real usando OpenGL e interfaces gráficas.
+
+**Funcionalidades**
+- Modelagem física simplificada de fusão
+- Simulação passo a passo
+- Visualização 3D em tempo real
+- Projeto modular e extensível
+
+---
+
+## 🚀 Tecnologias
+
+- Python 3.10+
+- NumPy
+- PyOpenGL
+- PyQt6
+- (Outros módulos conforme necessidade)
+
+---
+
+## 🧠 Como Rodar
+
+1. Crie e ative virtualenv:
+```bash
+python3 -m venv .venv
+source .venv/bin/activate

@@ -1,0 +1,367 @@
+2026-01-18 21:41:22,382 - __main__ - INFO - Starting FusionSim2 PRO Cockpit
+2026-01-18 21:41:22,382 - __main__ - INFO - Date: 2026-01-18 21:41:22
+2026-01-18 21:41:22,382 - __main__ - INFO - Python: 3.11.14 | packaged by conda-forge | (main, Oct 22 2025, 22:56:31) [Clang 19.1.7 ]
+2026-01-18 21:41:22,382 - __main__ - INFO - Arguments: {'theme': 'dark', 'mode': 'full', 'resolution': '1920x1080', 'no_splash': False, 'debug': False, 'profile': 'default'}
+2026-01-18 21:41:22,382 - __main__ - INFO - Checking dependencies...
+2026-01-18 21:41:22,655 - __main__ - WARNING - Missing optional dependencies: PyQt6, vpython
+2026-01-18 21:41:22,655 - __main__ - WARNING - Some features may be limited
+2026-01-18 21:41:24,538 - OpenGL.acceleratesupport - INFO - No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+2026-01-18 21:41:24,644 - __main__ - INFO - Successfully imported MainDashboard
+2026-01-18 21:41:24,660 - __main__ - CRITICAL - Failed to initialize main window: module 'config.constants' has no attribute 'DEFAULT_B_T'
+Traceback (most recent call last):
+  File "/Volumes/TITRAGO_DEV/fusionSum2_0/main_gui.py", line 409, in main
+    window = MainDashboard(
+             ^^^^^^^^^^^^^^
+TypeError: MainDashboard.__init__() got an unexpected keyword argument 'theme'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Volumes/TITRAGO_DEV/fusionSum2_0/main_gui.py", line 417, in main
+    window = MainDashboard()
+             ^^^^^^^^^^^^^^^
+  File "/Volumes/TITRAGO_DEV/fusionSum2_0/ui/dashboard.py", line 39, in __init__
+    self.sci_panel = ScientificControlPanel()
+                     ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Volumes/TITRAGO_DEV/fusionSum2_0/ui/control_panel.py", line 47, in __init__
+    self.setup_ui()
+  File "/Volumes/TITRAGO_DEV/fusionSum2_0/ui/control_panel.py", line 77, in setup_ui
+    self.tab_widget.addTab(self.create_magnetic_tab(), "Magnético")
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Volumes/TITRAGO_DEV/fusionSum2_0/ui/control_panel.py", line 108, in create_magnetic_tab
+    self.spin_bt = self._make_spinbox(const.DEFAULT_B_T, 0.1, 15.0, 0.1)
+                                      ^^^^^^^^^^^^^^^^^
+AttributeError: module 'config.constants' has no attribute 'DEFAULT_B_T'
+2026-01-18 21:49:22,658 - __main__ - INFO - Starting FusionSim2 PRO Cockpit
+2026-01-18 21:49:22,658 - __main__ - INFO - Date: 2026-01-18 21:49:22
+2026-01-18 21:49:22,658 - __main__ - INFO - Python: 3.11.14 | packaged by conda-forge | (main, Oct 22 2025, 22:56:31) [Clang 19.1.7 ]
+2026-01-18 21:49:22,658 - __main__ - INFO - Arguments: {'theme': 'dark', 'mode': 'full', 'resolution': '1920x1080', 'no_splash': False, 'debug': False, 'profile': 'default'}
+2026-01-18 21:49:22,658 - __main__ - INFO - Checking dependencies...
+2026-01-18 21:49:22,800 - __main__ - WARNING - Missing optional dependencies: PyQt6, vpython
+2026-01-18 21:49:22,800 - __main__ - WARNING - Some features may be limited
+2026-01-18 21:49:24,240 - __main__ - CRITICAL - Critical error during startup: name 'I_P' is not defined
+Traceback (most recent call last):
+  File "/Volumes/TITRAGO_DEV/fusionSum2_0/main_gui.py", line 384, in main
+    from ui.dashboard import MainDashboard
+  File "/Volumes/TITRAGO_DEV/fusionSum2_0/ui/dashboard.py", line 11, in <module>
+    from engine.simulation_loop import TokamakSimulator
+  File "/Volumes/TITRAGO_DEV/fusionSum2_0/engine/simulation_loop.py", line 9, in <module>
+    from physics.thermodynamics.energy_balance import calculate_energy_derivative
+  File "/Volumes/TITRAGO_DEV/fusionSum2_0/physics/thermodynamics/energy_balance.py", line 6, in <module>
+    from physics.nuclear.cross_sections import calculate_fusion_power_density
+  File "/Volumes/TITRAGO_DEV/fusionSum2_0/physics/nuclear/cross_sections.py", line 7, in <module>
+    from config.constants import k_B, e
+  File "/Volumes/TITRAGO_DEV/fusionSum2_0/config/constants.py", line 93, in <module>
+    GREENWALD_LIMIT = I_P / (3.14159 * MINOR_RADIUS**2)  # 10²⁰ m⁻³
+                      ^^^
+NameError: name 'I_P' is not defined
+2026-01-18 21:49:28,457 - __main__ - INFO - Starting FusionSim2 PRO Cockpit
+2026-01-18 21:49:28,457 - __main__ - INFO - Date: 2026-01-18 21:49:28
+2026-01-18 21:49:28,457 - __main__ - INFO - Python: 3.11.14 | packaged by conda-forge | (main, Oct 22 2025, 22:56:31) [Clang 19.1.7 ]
+2026-01-18 21:49:28,457 - __main__ - INFO - Arguments: {'theme': 'dark', 'mode': 'full', 'resolution': '1920x1080', 'no_splash': False, 'debug': False, 'profile': 'default'}
+2026-01-18 21:49:28,457 - __main__ - INFO - Checking dependencies...
+2026-01-18 21:49:28,563 - __main__ - WARNING - Missing optional dependencies: PyQt6, vpython
+2026-01-18 21:49:28,563 - __main__ - WARNING - Some features may be limited
+2026-01-18 21:49:29,769 - __main__ - CRITICAL - Critical error during startup: name 'I_P' is not defined
+Traceback (most recent call last):
+  File "/Volumes/TITRAGO_DEV/fusionSum2_0/main_gui.py", line 384, in main
+    from ui.dashboard import MainDashboard
+  File "/Volumes/TITRAGO_DEV/fusionSum2_0/ui/dashboard.py", line 11, in <module>
+    from engine.simulation_loop import TokamakSimulator
+  File "/Volumes/TITRAGO_DEV/fusionSum2_0/engine/simulation_loop.py", line 9, in <module>
+    from physics.thermodynamics.energy_balance import calculate_energy_derivative
+  File "/Volumes/TITRAGO_DEV/fusionSum2_0/physics/thermodynamics/energy_balance.py", line 6, in <module>
+    from physics.nuclear.cross_sections import calculate_fusion_power_density
+  File "/Volumes/TITRAGO_DEV/fusionSum2_0/physics/nuclear/cross_sections.py", line 7, in <module>
+    from config.constants import k_B, e
+  File "/Volumes/TITRAGO_DEV/fusionSum2_0/config/constants.py", line 93, in <module>
+    GREENWALD_LIMIT = I_P / (3.14159 * MINOR_RADIUS**2)  # 10²⁰ m⁻³
+                      ^^^
+NameError: name 'I_P' is not defined
+2026-01-18 22:01:08,819 - __main__ - INFO - Starting FusionSim2 PRO Cockpit
+2026-01-18 22:01:08,819 - __main__ - INFO - Date: 2026-01-18 22:01:08
+2026-01-18 22:01:08,819 - __main__ - INFO - Python: 3.11.14 | packaged by conda-forge | (main, Oct 22 2025, 22:56:31) [Clang 19.1.7 ]
+2026-01-18 22:01:08,819 - __main__ - INFO - Arguments: {'theme': 'dark', 'mode': 'full', 'resolution': '1920x1080', 'no_splash': False, 'debug': False, 'profile': 'default'}
+2026-01-18 22:01:08,819 - __main__ - INFO - Checking dependencies...
+2026-01-18 22:01:08,963 - __main__ - WARNING - Missing optional dependencies: PyQt6, vpython
+2026-01-18 22:01:08,963 - __main__ - WARNING - Some features may be limited
+2026-01-18 22:01:10,618 - __main__ - ERROR - Failed to import MainDashboard: cannot import name 'm_e' from 'config.constants' (/Volumes/TITRAGO_DEV/fusionSum2_0/config/constants.py)
+2026-01-18 22:01:10,618 - __main__ - CRITICAL - Could not import any dashboard module. Exiting.
+2026-01-18 22:04:55,230 - __main__ - INFO - Starting FusionSim2 PRO Cockpit
+2026-01-18 22:04:55,231 - __main__ - INFO - Date: 2026-01-18 22:04:55
+2026-01-18 22:04:55,231 - __main__ - INFO - Python: 3.11.14 | packaged by conda-forge | (main, Oct 22 2025, 22:56:31) [Clang 19.1.7 ]
+2026-01-18 22:04:55,231 - __main__ - INFO - Arguments: {'theme': 'dark', 'mode': 'full', 'resolution': '1920x1080', 'no_splash': False, 'debug': False, 'profile': 'default'}
+2026-01-18 22:04:55,231 - __main__ - INFO - Checking dependencies...
+2026-01-18 22:04:55,374 - __main__ - WARNING - Missing optional dependencies: PyQt6, vpython
+2026-01-18 22:04:55,374 - __main__ - WARNING - Some features may be limited
+2026-01-18 22:04:56,792 - __main__ - ERROR - Failed to import MainDashboard: cannot import name 'h' from 'config.constants' (/Volumes/TITRAGO_DEV/fusionSum2_0/config/constants.py)
+2026-01-18 22:04:56,792 - __main__ - CRITICAL - Could not import any dashboard module. Exiting.
+2026-01-18 22:15:58,605 - __main__ - INFO - Starting FusionSim2 PRO Cockpit
+2026-01-18 22:15:58,606 - __main__ - INFO - Date: 2026-01-18 22:15:58
+2026-01-18 22:15:58,606 - __main__ - INFO - Python: 3.11.14 | packaged by conda-forge | (main, Oct 22 2025, 22:56:31) [Clang 19.1.7 ]
+2026-01-18 22:15:58,606 - __main__ - INFO - Arguments: {'theme': 'dark', 'mode': 'full', 'resolution': '1920x1080', 'no_splash': False, 'debug': False, 'profile': 'default'}
+2026-01-18 22:15:58,606 - __main__ - INFO - Checking dependencies...
+2026-01-18 22:15:58,753 - __main__ - WARNING - Missing optional dependencies: PyQt6, vpython
+2026-01-18 22:15:58,753 - __main__ - WARNING - Some features may be limited
+2026-01-18 22:16:00,260 - OpenGL.acceleratesupport - INFO - No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+2026-01-18 22:16:00,424 - __main__ - INFO - Successfully imported MainDashboard
+2026-01-18 22:16:00,493 - __main__ - INFO - MainDashboard created successfully
+2026-01-18 22:16:00,593 - __main__ - INFO - Applied dark theme
+2026-01-18 22:16:00,593 - __main__ - INFO - Set window resolution to 1920x1080
+2026-01-18 22:16:00,602 - __main__ - INFO - FusionSim2 PRO started successfully
+2026-01-18 22:24:18,022 - __main__ - INFO - Shutting down FusionSim2 PRO
+2026-01-18 22:24:44,774 - __main__ - INFO - Starting FusionSim2 PRO Cockpit
+2026-01-18 22:24:44,774 - __main__ - INFO - Date: 2026-01-18 22:24:44
+2026-01-18 22:24:44,774 - __main__ - INFO - Python: 3.11.14 | packaged by conda-forge | (main, Oct 22 2025, 22:56:31) [Clang 19.1.7 ]
+2026-01-18 22:24:44,774 - __main__ - INFO - Arguments: {'theme': 'dark', 'mode': 'full', 'resolution': '1920x1080', 'no_splash': False, 'debug': False, 'profile': 'default'}
+2026-01-18 22:24:44,774 - __main__ - INFO - Checking dependencies...
+2026-01-18 22:24:44,921 - __main__ - WARNING - Missing optional dependencies: PyQt6, vpython
+2026-01-18 22:24:44,921 - __main__ - WARNING - Some features may be limited
+2026-01-18 22:24:46,500 - OpenGL.acceleratesupport - INFO - No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+2026-01-18 22:24:46,623 - __main__ - INFO - Successfully imported MainDashboard
+2026-01-18 22:24:46,722 - __main__ - INFO - MainDashboard created successfully
+2026-01-18 22:24:46,811 - __main__ - INFO - Applied dark theme
+2026-01-18 22:24:46,811 - __main__ - INFO - Set window resolution to 1920x1080
+2026-01-18 22:24:46,819 - __main__ - INFO - FusionSim2 PRO started successfully
+2026-01-18 22:34:34,891 - __main__ - INFO - Shutting down FusionSim2 PRO
+2026-01-18 22:34:37,572 - __main__ - INFO - Starting FusionSim2 PRO Cockpit
+2026-01-18 22:34:37,572 - __main__ - INFO - Date: 2026-01-18 22:34:37
+2026-01-18 22:34:37,572 - __main__ - INFO - Python: 3.11.14 | packaged by conda-forge | (main, Oct 22 2025, 22:56:31) [Clang 19.1.7 ]
+2026-01-18 22:34:37,572 - __main__ - INFO - Arguments: {'theme': 'dark', 'mode': 'full', 'resolution': '1920x1080', 'no_splash': False, 'debug': False, 'profile': 'default'}
+2026-01-18 22:34:37,572 - __main__ - INFO - Checking dependencies...
+2026-01-18 22:34:37,794 - __main__ - WARNING - Missing optional dependencies: PyQt6, vpython
+2026-01-18 22:34:37,794 - __main__ - WARNING - Some features may be limited
+2026-01-18 22:34:39,995 - __main__ - INFO - Starting FusionSim2 PRO Cockpit
+2026-01-18 22:34:39,995 - __main__ - INFO - Date: 2026-01-18 22:34:39
+2026-01-18 22:34:39,995 - __main__ - INFO - Python: 3.11.14 | packaged by conda-forge | (main, Oct 22 2025, 22:56:31) [Clang 19.1.7 ]
+2026-01-18 22:34:39,995 - __main__ - INFO - Arguments: {'theme': 'dark', 'mode': 'full', 'resolution': '1920x1080', 'no_splash': False, 'debug': False, 'profile': 'default'}
+2026-01-18 22:34:39,995 - __main__ - INFO - Checking dependencies...
+2026-01-18 22:34:40,179 - __main__ - WARNING - Missing optional dependencies: PyQt6, vpython
+2026-01-18 22:34:40,179 - __main__ - WARNING - Some features may be limited
+2026-01-18 22:34:41,588 - OpenGL.acceleratesupport - INFO - No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+2026-01-18 22:34:41,717 - __main__ - INFO - Successfully imported MainDashboard
+2026-01-18 22:34:42,036 - __main__ - INFO - MainDashboard created successfully
+2026-01-18 22:34:42,154 - __main__ - INFO - Applied dark theme
+2026-01-18 22:34:42,154 - __main__ - INFO - Set window resolution to 1920x1080
+2026-01-18 22:34:42,170 - __main__ - INFO - FusionSim2 PRO started successfully
+2026-01-18 22:38:31,677 - __main__ - INFO - Starting FusionSim2 PRO Cockpit
+2026-01-18 22:38:31,677 - __main__ - INFO - Date: 2026-01-18 22:38:31
+2026-01-18 22:38:31,677 - __main__ - INFO - Python: 3.11.14 | packaged by conda-forge | (main, Oct 22 2025, 22:56:31) [Clang 19.1.7 ]
+2026-01-18 22:38:31,677 - __main__ - INFO - Arguments: {'theme': 'dark', 'mode': 'full', 'resolution': '1920x1080', 'no_splash': False, 'debug': False, 'profile': 'default'}
+2026-01-18 22:38:31,677 - __main__ - INFO - Checking dependencies...
+2026-01-18 22:38:31,817 - __main__ - WARNING - Missing optional dependencies: PyQt6, vpython
+2026-01-18 22:38:31,817 - __main__ - WARNING - Some features may be limited
+2026-01-18 22:38:33,810 - OpenGL.acceleratesupport - INFO - No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+2026-01-18 22:38:33,929 - __main__ - INFO - Successfully imported MainDashboard
+2026-01-18 22:38:34,251 - __main__ - INFO - MainDashboard created successfully
+2026-01-18 22:38:34,356 - __main__ - INFO - Applied dark theme
+2026-01-18 22:38:34,356 - __main__ - INFO - Set window resolution to 1920x1080
+2026-01-18 22:38:34,374 - __main__ - INFO - FusionSim2 PRO started successfully
+2026-01-18 22:40:47,797 - __main__ - INFO - Shutting down FusionSim2 PRO
+2026-01-18 22:43:56,287 - __main__ - INFO - Starting FusionSim2 PRO Cockpit
+2026-01-18 22:43:56,288 - __main__ - INFO - Date: 2026-01-18 22:43:56
+2026-01-18 22:43:56,288 - __main__ - INFO - Python: 3.11.14 | packaged by conda-forge | (main, Oct 22 2025, 22:56:31) [Clang 19.1.7 ]
+2026-01-18 22:43:56,288 - __main__ - INFO - Arguments: {'theme': 'dark', 'mode': 'full', 'resolution': '1920x1080', 'no_splash': False, 'debug': False, 'profile': 'default'}
+2026-01-18 22:43:56,288 - __main__ - INFO - Checking dependencies...
+2026-01-18 22:43:56,437 - __main__ - WARNING - Missing optional dependencies: PyQt6, vpython
+2026-01-18 22:43:56,437 - __main__ - WARNING - Some features may be limited
+2026-01-18 22:43:58,198 - OpenGL.acceleratesupport - INFO - No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+2026-01-18 22:43:58,328 - __main__ - INFO - Successfully imported MainDashboard
+2026-01-18 22:43:58,640 - __main__ - INFO - MainDashboard created successfully
+2026-01-18 22:43:58,745 - __main__ - INFO - Applied dark theme
+2026-01-18 22:43:58,745 - __main__ - INFO - Set window resolution to 1920x1080
+2026-01-18 22:43:58,764 - __main__ - INFO - FusionSim2 PRO started successfully
+2026-01-18 22:49:49,779 - __main__ - INFO - Shutting down FusionSim2 PRO
+2026-01-18 22:49:54,747 - __main__ - INFO - Starting FusionSim2 PRO Cockpit
+2026-01-18 22:49:54,747 - __main__ - INFO - Date: 2026-01-18 22:49:54
+2026-01-18 22:49:54,747 - __main__ - INFO - Python: 3.11.14 | packaged by conda-forge | (main, Oct 22 2025, 22:56:31) [Clang 19.1.7 ]
+2026-01-18 22:49:54,747 - __main__ - INFO - Arguments: {'theme': 'dark', 'mode': 'full', 'resolution': '1920x1080', 'no_splash': False, 'debug': False, 'profile': 'default'}
+2026-01-18 22:49:54,747 - __main__ - INFO - Checking dependencies...
+2026-01-18 22:49:54,903 - __main__ - WARNING - Missing optional dependencies: PyQt6, vpython
+2026-01-18 22:49:54,903 - __main__ - WARNING - Some features may be limited
+2026-01-18 22:49:56,464 - OpenGL.acceleratesupport - INFO - No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+2026-01-18 22:49:56,588 - __main__ - INFO - Successfully imported MainDashboard
+2026-01-18 22:49:56,900 - __main__ - INFO - MainDashboard created successfully
+2026-01-18 22:49:57,024 - __main__ - INFO - Applied dark theme
+2026-01-18 22:49:57,024 - __main__ - INFO - Set window resolution to 1920x1080
+2026-01-18 22:49:57,048 - __main__ - INFO - FusionSim2 PRO started successfully
+2026-01-18 23:10:54,521 - __main__ - INFO - Shutting down FusionSim2 PRO
+2026-01-18 23:11:08,380 - __main__ - INFO - Starting FusionSim2 PRO Cockpit
+2026-01-18 23:11:08,380 - __main__ - INFO - Date: 2026-01-18 23:11:08
+2026-01-18 23:11:08,380 - __main__ - INFO - Python: 3.11.14 | packaged by conda-forge | (main, Oct 22 2025, 22:56:31) [Clang 19.1.7 ]
+2026-01-18 23:11:08,380 - __main__ - INFO - Arguments: {'theme': 'dark', 'mode': 'full', 'resolution': '1920x1080', 'no_splash': False, 'debug': False, 'profile': 'default'}
+2026-01-18 23:11:08,381 - __main__ - INFO - Checking dependencies...
+2026-01-18 23:11:08,524 - __main__ - WARNING - Missing optional dependencies: PyQt6, vpython
+2026-01-18 23:11:08,524 - __main__ - WARNING - Some features may be limited
+2026-01-18 23:11:10,092 - OpenGL.acceleratesupport - INFO - No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+2026-01-18 23:11:10,214 - __main__ - INFO - Successfully imported MainDashboard
+2026-01-18 23:11:10,497 - __main__ - INFO - MainDashboard created successfully
+2026-01-18 23:11:10,603 - __main__ - INFO - Applied dark theme
+2026-01-18 23:11:10,603 - __main__ - INFO - Set window resolution to 1920x1080
+2026-01-18 23:11:10,618 - __main__ - INFO - FusionSim2 PRO started successfully
+2026-01-18 23:16:45,921 - __main__ - INFO - Shutting down FusionSim2 PRO
+2026-01-18 23:21:13,062 - __main__ - INFO - Starting FusionSim2 PRO Cockpit
+2026-01-18 23:21:13,062 - __main__ - INFO - Date: 2026-01-18 23:21:13
+2026-01-18 23:21:13,062 - __main__ - INFO - Python: 3.11.14 | packaged by conda-forge | (main, Oct 22 2025, 22:56:31) [Clang 19.1.7 ]
+2026-01-18 23:21:13,062 - __main__ - INFO - Arguments: {'theme': 'dark', 'mode': 'full', 'resolution': '1920x1080', 'no_splash': False, 'debug': False, 'profile': 'default'}
+2026-01-18 23:21:13,062 - __main__ - INFO - Checking dependencies...
+2026-01-18 23:21:13,207 - __main__ - WARNING - Missing optional dependencies: PyQt6, vpython
+2026-01-18 23:21:13,207 - __main__ - WARNING - Some features may be limited
+2026-01-18 23:21:14,709 - OpenGL.acceleratesupport - INFO - No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+2026-01-18 23:21:14,831 - __main__ - INFO - Successfully imported MainDashboard
+2026-01-18 23:21:15,161 - __main__ - INFO - MainDashboard created successfully
+2026-01-18 23:21:15,296 - __main__ - INFO - Applied dark theme
+2026-01-18 23:21:15,296 - __main__ - INFO - Set window resolution to 1920x1080
+2026-01-18 23:21:15,322 - __main__ - INFO - FusionSim2 PRO started successfully
+2026-01-18 23:26:54,702 - __main__ - INFO - Shutting down FusionSim2 PRO
+2026-01-18 23:41:11,085 - __main__ - INFO - Starting FusionSim2 PRO Cockpit
+2026-01-18 23:41:11,085 - __main__ - INFO - Date: 2026-01-18 23:41:11
+2026-01-18 23:41:11,085 - __main__ - INFO - Python: 3.11.14 | packaged by conda-forge | (main, Oct 22 2025, 22:56:31) [Clang 19.1.7 ]
+2026-01-18 23:41:11,085 - __main__ - INFO - Arguments: {'theme': 'dark', 'mode': 'full', 'resolution': '1920x1080', 'no_splash': False, 'debug': False, 'profile': 'default'}
+2026-01-18 23:41:11,085 - __main__ - INFO - Checking dependencies...
+2026-01-18 23:41:11,229 - __main__ - WARNING - Missing optional dependencies: PyQt6, vpython
+2026-01-18 23:41:11,229 - __main__ - WARNING - Some features may be limited
+2026-01-18 23:41:12,657 - OpenGL.acceleratesupport - INFO - No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+2026-01-18 23:41:12,778 - __main__ - INFO - Successfully imported MainDashboard
+2026-01-18 23:41:13,099 - __main__ - INFO - MainDashboard created successfully
+2026-01-18 23:41:13,203 - __main__ - INFO - Applied dark theme
+2026-01-18 23:41:13,203 - __main__ - INFO - Set window resolution to 1920x1080
+2026-01-18 23:41:13,221 - __main__ - INFO - FusionSim2 PRO started successfully
+2026-01-18 23:56:18,850 - __main__ - INFO - Shutting down FusionSim2 PRO
+2026-01-19 18:31:16,845 - __main__ - INFO - Starting FusionSim2 PRO Cockpit
+2026-01-19 18:31:16,845 - __main__ - INFO - Date: 2026-01-19 18:31:16
+2026-01-19 18:31:16,845 - __main__ - INFO - Python: 3.11.14 | packaged by conda-forge | (main, Oct 22 2025, 22:56:31) [Clang 19.1.7 ]
+2026-01-19 18:31:16,845 - __main__ - INFO - Arguments: {'theme': 'dark', 'mode': 'full', 'resolution': '1920x1080', 'no_splash': False, 'debug': False, 'profile': 'default'}
+2026-01-19 18:31:16,845 - __main__ - INFO - Checking dependencies...
+2026-01-19 18:31:17,054 - __main__ - WARNING - Missing optional dependencies: PyQt6, vpython
+2026-01-19 18:31:17,054 - __main__ - WARNING - Some features may be limited
+2026-01-19 18:31:18,439 - OpenGL.acceleratesupport - INFO - No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+2026-01-19 18:31:18,559 - __main__ - INFO - Successfully imported MainDashboard
+2026-01-19 18:31:18,883 - __main__ - INFO - MainDashboard created successfully
+2026-01-19 18:31:18,986 - __main__ - INFO - Applied dark theme
+2026-01-19 18:31:18,986 - __main__ - INFO - Set window resolution to 1920x1080
+2026-01-19 18:31:19,006 - __main__ - INFO - FusionSim2 PRO started successfully
+2026-01-19 18:48:47,649 - __main__ - INFO - Starting FusionSim2 PRO Cockpit
+2026-01-19 18:48:47,649 - __main__ - INFO - Date: 2026-01-19 18:48:47
+2026-01-19 18:48:47,649 - __main__ - INFO - Python: 3.11.14 | packaged by conda-forge | (main, Oct 22 2025, 22:56:31) [Clang 19.1.7 ]
+2026-01-19 18:48:47,649 - __main__ - INFO - Arguments: {'theme': 'dark', 'mode': 'full', 'resolution': '1920x1080', 'no_splash': False, 'debug': False, 'profile': 'default'}
+2026-01-19 18:48:47,649 - __main__ - INFO - Checking dependencies...
+2026-01-19 18:48:47,836 - __main__ - WARNING - Missing optional dependencies: PyQt6, vpython
+2026-01-19 18:48:47,837 - __main__ - WARNING - Some features may be limited
+2026-01-19 18:48:50,025 - OpenGL.acceleratesupport - INFO - No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+2026-01-19 18:48:50,198 - __main__ - INFO - Successfully imported MainDashboard
+2026-01-19 18:48:50,600 - __main__ - INFO - MainDashboard created successfully
+2026-01-19 18:48:50,766 - __main__ - INFO - Applied dark theme
+2026-01-19 18:48:50,767 - __main__ - INFO - Set window resolution to 1920x1080
+2026-01-19 18:48:50,803 - __main__ - INFO - FusionSim2 PRO started successfully
+2026-01-19 18:56:44,159 - __main__ - INFO - Shutting down FusionSim2 PRO
+2026-01-19 18:56:48,261 - __main__ - INFO - Starting FusionSim2 PRO Cockpit
+2026-01-19 18:56:48,261 - __main__ - INFO - Date: 2026-01-19 18:56:48
+2026-01-19 18:56:48,261 - __main__ - INFO - Python: 3.11.14 | packaged by conda-forge | (main, Oct 22 2025, 22:56:31) [Clang 19.1.7 ]
+2026-01-19 18:56:48,261 - __main__ - INFO - Arguments: {'theme': 'dark', 'mode': 'full', 'resolution': '1920x1080', 'no_splash': False, 'debug': False, 'profile': 'default'}
+2026-01-19 18:56:48,261 - __main__ - INFO - Checking dependencies...
+2026-01-19 18:56:48,406 - __main__ - WARNING - Missing optional dependencies: PyQt6, vpython
+2026-01-19 18:56:48,406 - __main__ - WARNING - Some features may be limited
+2026-01-19 18:56:49,820 - OpenGL.acceleratesupport - INFO - No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+2026-01-19 18:56:49,936 - __main__ - INFO - Successfully imported MainDashboard
+2026-01-19 18:56:50,199 - __main__ - INFO - MainDashboard created successfully
+2026-01-19 18:56:50,319 - __main__ - INFO - Applied dark theme
+2026-01-19 18:56:50,319 - __main__ - INFO - Set window resolution to 1920x1080
+2026-01-19 18:56:50,334 - __main__ - INFO - FusionSim2 PRO started successfully
+2026-01-19 19:44:20,932 - __main__ - INFO - Shutting down FusionSim2 PRO
+2026-01-19 19:44:24,876 - __main__ - INFO - Starting FusionSim2 PRO Cockpit
+2026-01-19 19:44:24,876 - __main__ - INFO - Date: 2026-01-19 19:44:24
+2026-01-19 19:44:24,876 - __main__ - INFO - Python: 3.11.14 | packaged by conda-forge | (main, Oct 22 2025, 22:56:31) [Clang 19.1.7 ]
+2026-01-19 19:44:24,876 - __main__ - INFO - Arguments: {'theme': 'dark', 'mode': 'full', 'resolution': '1920x1080', 'no_splash': False, 'debug': False, 'profile': 'default'}
+2026-01-19 19:44:24,876 - __main__ - INFO - Checking dependencies...
+2026-01-19 19:44:25,018 - __main__ - WARNING - Missing optional dependencies: PyQt6, vpython
+2026-01-19 19:44:25,018 - __main__ - WARNING - Some features may be limited
+2026-01-19 19:44:26,407 - OpenGL.acceleratesupport - INFO - No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+2026-01-19 19:44:26,525 - __main__ - INFO - Successfully imported MainDashboard
+2026-01-19 19:44:26,801 - __main__ - INFO - MainDashboard created successfully
+2026-01-19 19:44:26,905 - __main__ - INFO - Applied dark theme
+2026-01-19 19:44:26,905 - __main__ - INFO - Set window resolution to 1920x1080
+2026-01-19 19:44:26,919 - __main__ - INFO - FusionSim2 PRO started successfully
+2026-01-19 19:57:04,589 - __main__ - INFO - Shutting down FusionSim2 PRO
+2026-01-19 19:57:08,767 - __main__ - INFO - Starting FusionSim2 PRO Cockpit
+2026-01-19 19:57:08,767 - __main__ - INFO - Date: 2026-01-19 19:57:08
+2026-01-19 19:57:08,767 - __main__ - INFO - Python: 3.11.14 | packaged by conda-forge | (main, Oct 22 2025, 22:56:31) [Clang 19.1.7 ]
+2026-01-19 19:57:08,767 - __main__ - INFO - Arguments: {'theme': 'dark', 'mode': 'full', 'resolution': '1920x1080', 'no_splash': False, 'debug': False, 'profile': 'default'}
+2026-01-19 19:57:08,767 - __main__ - INFO - Checking dependencies...
+2026-01-19 19:57:08,912 - __main__ - WARNING - Missing optional dependencies: PyQt6, vpython
+2026-01-19 19:57:08,912 - __main__ - WARNING - Some features may be limited
+2026-01-19 19:57:10,257 - OpenGL.acceleratesupport - INFO - No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+2026-01-19 19:57:10,378 - __main__ - INFO - Successfully imported MainDashboard
+2026-01-19 19:57:10,620 - __main__ - INFO - MainDashboard created successfully
+2026-01-19 19:57:10,722 - __main__ - INFO - Applied dark theme
+2026-01-19 19:57:10,722 - __main__ - INFO - Set window resolution to 1920x1080
+2026-01-19 19:57:10,736 - __main__ - INFO - FusionSim2 PRO started successfully
+2026-01-19 20:08:02,181 - __main__ - INFO - Shutting down FusionSim2 PRO
+2026-01-19 20:08:12,693 - __main__ - INFO - Starting FusionSim2 PRO Cockpit
+2026-01-19 20:08:12,693 - __main__ - INFO - Date: 2026-01-19 20:08:12
+2026-01-19 20:08:12,693 - __main__ - INFO - Python: 3.11.14 | packaged by conda-forge | (main, Oct 22 2025, 22:56:31) [Clang 19.1.7 ]
+2026-01-19 20:08:12,693 - __main__ - INFO - Arguments: {'theme': 'dark', 'mode': 'full', 'resolution': '1920x1080', 'no_splash': False, 'debug': False, 'profile': 'default'}
+2026-01-19 20:08:12,693 - __main__ - INFO - Checking dependencies...
+2026-01-19 20:08:12,839 - __main__ - WARNING - Missing optional dependencies: PyQt6, vpython
+2026-01-19 20:08:12,839 - __main__ - WARNING - Some features may be limited
+2026-01-19 20:08:14,212 - OpenGL.acceleratesupport - INFO - No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+2026-01-19 20:08:14,331 - __main__ - INFO - Successfully imported MainDashboard
+2026-01-19 20:08:14,592 - __main__ - INFO - MainDashboard created successfully
+2026-01-19 20:08:14,695 - __main__ - INFO - Applied dark theme
+2026-01-19 20:08:14,695 - __main__ - INFO - Set window resolution to 1920x1080
+2026-01-19 20:08:14,712 - __main__ - INFO - FusionSim2 PRO started successfully
+2026-01-19 20:14:23,059 - __main__ - INFO - Shutting down FusionSim2 PRO
+2026-01-19 20:14:39,130 - __main__ - INFO - Starting FusionSim2 PRO Cockpit
+2026-01-19 20:14:39,131 - __main__ - INFO - Date: 2026-01-19 20:14:39
+2026-01-19 20:14:39,131 - __main__ - INFO - Python: 3.11.14 | packaged by conda-forge | (main, Oct 22 2025, 22:56:31) [Clang 19.1.7 ]
+2026-01-19 20:14:39,131 - __main__ - INFO - Arguments: {'theme': 'dark', 'mode': 'full', 'resolution': '1920x1080', 'no_splash': False, 'debug': False, 'profile': 'default'}
+2026-01-19 20:14:39,131 - __main__ - INFO - Checking dependencies...
+2026-01-19 20:14:39,277 - __main__ - WARNING - Missing optional dependencies: PyQt6, vpython
+2026-01-19 20:14:39,277 - __main__ - WARNING - Some features may be limited
+2026-01-19 20:14:40,695 - OpenGL.acceleratesupport - INFO - No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+2026-01-19 20:14:40,819 - __main__ - INFO - Successfully imported MainDashboard
+2026-01-19 20:14:41,085 - __main__ - INFO - MainDashboard created successfully
+2026-01-19 20:14:41,189 - __main__ - INFO - Applied dark theme
+2026-01-19 20:14:41,189 - __main__ - INFO - Set window resolution to 1920x1080
+2026-01-19 20:14:41,208 - __main__ - INFO - FusionSim2 PRO started successfully
+2026-01-19 20:19:15,698 - __main__ - INFO - Shutting down FusionSim2 PRO
+2026-01-19 20:19:24,436 - __main__ - INFO - Starting FusionSim2 PRO Cockpit
+2026-01-19 20:19:24,436 - __main__ - INFO - Date: 2026-01-19 20:19:24
+2026-01-19 20:19:24,436 - __main__ - INFO - Python: 3.11.14 | packaged by conda-forge | (main, Oct 22 2025, 22:56:31) [Clang 19.1.7 ]
+2026-01-19 20:19:24,436 - __main__ - INFO - Arguments: {'theme': 'dark', 'mode': 'full', 'resolution': '1920x1080', 'no_splash': False, 'debug': False, 'profile': 'default'}
+2026-01-19 20:19:24,436 - __main__ - INFO - Checking dependencies...
+2026-01-19 20:19:24,578 - __main__ - WARNING - Missing optional dependencies: PyQt6, vpython
+2026-01-19 20:19:24,578 - __main__ - WARNING - Some features may be limited
+2026-01-19 20:19:25,955 - OpenGL.acceleratesupport - INFO - No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+2026-01-19 20:19:26,085 - __main__ - INFO - Successfully imported MainDashboard
+2026-01-19 20:19:26,359 - __main__ - INFO - MainDashboard created successfully
+2026-01-19 20:19:26,529 - __main__ - INFO - Applied dark theme
+2026-01-19 20:19:26,529 - __main__ - INFO - Set window resolution to 1920x1080
+2026-01-19 20:19:26,547 - __main__ - INFO - FusionSim2 PRO started successfully
+2026-01-19 20:48:27,285 - __main__ - INFO - Starting FusionSim2 PRO Cockpit
+2026-01-19 20:48:27,287 - __main__ - INFO - Date: 2026-01-19 20:48:27
+2026-01-19 20:48:27,287 - __main__ - INFO - Python: 3.11.14 | packaged by conda-forge | (main, Oct 22 2025, 22:56:31) [Clang 19.1.7 ]
+2026-01-19 20:48:27,287 - __main__ - INFO - Arguments: {'theme': 'dark', 'mode': 'full', 'resolution': '1920x1080', 'no_splash': False, 'debug': False, 'profile': 'default'}
+2026-01-19 20:48:27,287 - __main__ - INFO - Checking dependencies...
+2026-01-19 20:48:28,031 - __main__ - WARNING - Missing optional dependencies: PyQt6, vpython
+2026-01-19 20:48:28,031 - __main__ - WARNING - Some features may be limited
+2026-01-19 20:48:29,989 - OpenGL.acceleratesupport - INFO - No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+2026-01-19 20:48:30,188 - __main__ - INFO - Successfully imported MainDashboard
+2026-01-19 20:48:30,745 - __main__ - INFO - MainDashboard created successfully
+2026-01-19 20:48:30,928 - __main__ - INFO - Applied dark theme
+2026-01-19 20:48:30,928 - __main__ - INFO - Set window resolution to 1920x1080
+2026-01-19 20:48:30,989 - __main__ - INFO - FusionSim2 PRO started successfully
+2026-01-19 20:59:41,436 - __main__ - INFO - Shutting down FusionSim2 PRO
+2026-01-19 21:06:09,390 - __main__ - INFO - Starting FusionSim2 PRO Cockpit
+2026-01-19 21:06:09,391 - __main__ - INFO - Date: 2026-01-19 21:06:09
+2026-01-19 21:06:09,391 - __main__ - INFO - Python: 3.11.14 | packaged by conda-forge | (main, Oct 22 2025, 22:56:31) [Clang 19.1.7 ]
+2026-01-19 21:06:09,391 - __main__ - INFO - Arguments: {'theme': 'dark', 'mode': 'full', 'resolution': '1920x1080', 'no_splash': False, 'debug': False, 'profile': 'default'}
+2026-01-19 21:06:09,391 - __main__ - INFO - Checking dependencies...
+2026-01-19 21:06:09,544 - __main__ - WARNING - Missing optional dependencies: PyQt6, vpython
+2026-01-19 21:06:09,544 - __main__ - WARNING - Some features may be limited
+2026-01-19 21:06:10,948 - OpenGL.acceleratesupport - INFO - No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+2026-01-19 21:06:11,065 - __main__ - INFO - Successfully imported MainDashboard
+2026-01-19 21:06:11,305 - __main__ - INFO - MainDashboard created successfully
+2026-01-19 21:06:11,408 - __main__ - INFO - Applied dark theme
+2026-01-19 21:06:11,408 - __main__ - INFO - Set window resolution to 1920x1080
+2026-01-19 21:06:11,424 - __main__ - INFO - FusionSim2 PRO started successfully

@@ -1,0 +1,36 @@
+# FusionSim2 GUI Configuration
+version: "2.0.0"
+
+window:
+  default_width: 1600
+  default_height: 900
+  maximized: false
+  position:
+    x: 100
+    y: 100
+
+theme:
+  default: "dark"
+  available: ["dark", "light", "hightech", "fusion"]
+  accent_color: "#00aaff"
+  font_family: "Segoe UI"
+  font_size: 10
+
+dashboard:
+  auto_save_interval: 300  # seconds
+  enable_animations: true
+  show_tooltips: true
+  update_rate: 60  # Hz
+
+performance:
+  enable_hardware_acceleration: true
+  texture_quality: "high"
+  antialiasing: 4
+  max_fps: 60
+
+shortcuts:
+  toggle_fullscreen: "F11"
+  screenshot: "Ctrl+P"
+  save_session: "Ctrl+S"
+  load_session: "Ctrl+O"
+  emergency_stop: "Ctrl+E"
